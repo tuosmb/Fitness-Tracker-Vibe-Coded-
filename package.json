@@ -1,0 +1,9 @@
+{
+  "name": "fitness-tracker-vibe-coded",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mobile-first personal fitness tracker PWA",
+  "scripts": {
+    "test": "node --test"
+  }
+}
